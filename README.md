@@ -48,6 +48,18 @@ Run interactively:
 node bin/repro-pack.js
 ```
 
+## Project Status
+
+Public MVP, released as `v0.1.0`.
+
+Current proof:
+
+- 7 local tests.
+- Local demo for incomplete bug reports.
+- Local security demo for secret-looking logs.
+- No installed dependencies.
+- Public launch results in [docs/public-launch-results-2026-06-18.md](docs/public-launch-results-2026-06-18.md).
+
 ## Input Shape
 
 ```json
