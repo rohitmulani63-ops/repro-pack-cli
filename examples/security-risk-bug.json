@@ -1,0 +1,18 @@
+{
+  "title": "Build fails after adding payment config",
+  "body": "The app fails during startup after I changed the payment config.",
+  "projectVersion": "0.4.2",
+  "environment": {
+    "os": "macOS 15",
+    "runtime": "Node.js 24",
+    "packageManager": "npm"
+  },
+  "steps": [
+    "Copy the payment config into the project",
+    "Run the app",
+    "Open checkout"
+  ],
+  "expected": "Checkout loads",
+  "actual": "Startup fails with a config error",
+  "logs": "PAYMENT_SECRET=example-secret-value should not be posted publicly"
+}

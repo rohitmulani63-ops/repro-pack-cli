@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security-sensitive reports
+    url: https://github.com/rohitmulani63-ops/repro-pack-cli/security/policy
+    about: Please do not post secrets, exploit details, or private logs publicly.

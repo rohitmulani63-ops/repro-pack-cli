@@ -1,0 +1,11 @@
+{
+  "title": "CSV export crashes",
+  "body": "The app crashes when I export a CSV from the dashboard.",
+  "environment": {
+    "os": "Windows 11"
+  },
+  "steps": [
+    "Open the dashboard"
+  ],
+  "actual": "The app closes"
+}

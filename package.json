@@ -1,0 +1,27 @@
+{
+  "name": "repro-pack-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "No-cost local CLI that turns weak bug reports into maintainer-ready reproduction packs.",
+  "bin": {
+    "repro-pack": "./bin/repro-pack.js"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "demo": "node bin/repro-pack.js --input examples/incomplete-bug.json --stdout",
+    "demo:security": "node bin/repro-pack.js --input examples/security-risk-bug.json --stdout"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "open-source",
+    "maintainers",
+    "issue-triage",
+    "bug-reports",
+    "reproducible-example",
+    "local-first",
+    "no-api"
+  ],
+  "license": "MIT"
+}
