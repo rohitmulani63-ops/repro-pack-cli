@@ -6,7 +6,6 @@ Repro Pack CLI is now public and released as the second project in the local-fir
 
 - Repository: https://github.com/rohitmulani63-ops/repro-pack-cli
 - Release v0.1.0: https://github.com/rohitmulani63-ops/repro-pack-cli/releases/tag/v0.1.0
-- Companion project: https://github.com/rohitmulani63-ops/oss-intake-doctor
 
 ## Repo Setup Completed
 

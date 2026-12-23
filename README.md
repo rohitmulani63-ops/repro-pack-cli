@@ -109,7 +109,7 @@ Repro Pack CLI:
 
 ## Relationship To OSS Intake Doctor
 
-Repro Pack CLI is a companion project to [OSS Intake Doctor](https://github.com/rohitmulani63-ops/oss-intake-doctor).
+Repro Pack CLI is a companion project to OSS Intake Doctor.
 
 OSS Intake Doctor helps maintainers inspect issue intake quality.
 
